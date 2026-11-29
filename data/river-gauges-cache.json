@@ -1,825 +1,699 @@
 {
-  "generatedAt": "2026-11-29T10:13:55.174Z",
-  "count": 117,
+  "generatedAt": "2026-11-29T19:10:36.468Z",
+  "count": 99,
   "events": [
     {
       "id": "DCBN8",
-      "title": "Devils Lake near Devils Lake - major (49.85 ft)",
+      "title": "Devils Lake near Devils Lake - major (49.78 ft)",
       "lat": 48.0994444444444,
       "lon": -98.9027777777778,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 49.85
+      "mag": 49.78
     },
     {
       "id": "ESLN8",
-      "title": "Eastern Stump Lake near Lakota - major (49.78 ft)",
+      "title": "Eastern Stump Lake near Lakota - major (49.79 ft)",
       "lat": 47.8686111111111,
       "lon": -98.3575,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "critical",
-      "mag": 49.78
+      "mag": 49.79
     },
     {
       "id": "MCBC1",
       "title": "Marsh Creek Reservoir   - action (168.41 ft)",
       "lat": 37.89,
       "lon": -121.72611111111,
-      "time": "2026-11-29T08:00:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "critical",
       "mag": 168.41
     },
     {
-      "id": "MFBW4",
-      "title": "Middle Fork Powder River near Barnum - moderate (15.42 ft)",
-      "lat": 43.57774,
-      "lon": -107.1384,
-      "time": "2026-11-29T08:45:00Z",
-      "severity": "critical",
-      "mag": 15.42
-    },
-    {
       "id": "MNRC2",
-      "title": "Mancos River near Mancos - minor (6.2 ft)",
+      "title": "Mancos River near Mancos - minor (6.17 ft)",
       "lat": 37.3572184,
       "lon": -108.254803,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 6.2
+      "mag": 6.17
     },
     {
       "id": "SRPW1",
-      "title": "Skokomish River near Potlatch - action (15.66 ft)",
+      "title": "Skokomish River near Potlatch - action (15.44 ft)",
       "lat": 47.31,
       "lon": -123.17583333333,
-      "time": "2026-11-29T08:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "critical",
-      "mag": 15.66
+      "mag": 15.44
     },
     {
       "id": "AKFM7",
-      "title": "Current River at Akers - low threshold (0.56 ft)",
+      "title": "Current River at Akers - low threshold (0.61 ft)",
       "lat": 37.375694,
       "lon": -91.552778,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "warning",
-      "mag": 0.56
+      "mag": 0.61
     },
     {
       "id": "ALYM7",
-      "title": "Jacks Fork at Alley Spring - low threshold (1.1 ft)",
+      "title": "Jacks Fork at Alley Spring - low threshold (1.18 ft)",
       "lat": 37.14817,
       "lon": -91.44308,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "warning",
-      "mag": 1.1
+      "mag": 1.18
     },
     {
       "id": "BDGM3",
-      "title": "Taunton River near Bridgewater - minor (8.56 ft)",
+      "title": "Taunton River near Bridgewater - minor (8.37 ft)",
       "lat": 41.9339903,
       "lon": -70.9564307,
-      "time": "2026-11-29T08:45:00Z",
+      "time": "2026-11-29T17:45:00Z",
       "severity": "critical",
-      "mag": 8.56
+      "mag": 8.37
     },
     {
       "id": "BOON4",
-      "title": "Rockaway River at Boonton - action (305.93 ft)",
+      "title": "Rockaway River at Boonton - action (305.86 ft)",
       "lat": 40.89527778,
       "lon": -74.39777778,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 305.93
+      "mag": 305.86
     },
     {
       "id": "BRKM2",
-      "title": "Potomac River near Washington DC (Little Falls) - action (5.73 ft)",
+      "title": "Potomac River near Washington DC (Little Falls) - action (5.78 ft)",
       "lat": 38.949722222222,
       "lon": -77.127777777778,
-      "time": "2026-11-29T08:50:00Z",
+      "time": "2026-11-29T17:50:00Z",
       "severity": "critical",
-      "mag": 5.73
+      "mag": 5.78
     },
     {
-      "id": "DVLO1",
-      "title": "Tuscarawas River at Dover Dam Tailwater - action (5.92 ft)",
-      "lat": 40.529722222222,
-      "lon": -81.43,
-      "time": "2026-11-29T09:15:00Z",
+      "id": "CASM1",
+      "title": "Atlantic Coast at Portland (IN MLLW) - action (10.77 ft)",
+      "lat": 43.656667,
+      "lon": -70.246667,
+      "time": "2026-11-29T18:36:00Z",
       "severity": "critical",
-      "mag": 5.92
+      "mag": 10.77
     },
     {
       "id": "DWEM7",
       "title": "East Fork Drywood Creek at Prairie State Park - low threshold (1.13 ft)",
       "lat": 37.53527,
       "lon": -94.55805,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "warning",
       "mag": 1.13
     },
     {
-      "id": "EBDI2",
-      "title": "East Branch Du Page River at Lisle - low threshold (5.48 ft)",
-      "lat": 41.7928,
-      "lon": -88.0789,
-      "time": "2026-11-29T08:45:00Z",
-      "severity": "warning",
-      "mag": 5.48
-    },
-    {
       "id": "FYTM7",
-      "title": "Moniteau Creek near Fayette - low threshold (4.85 ft)",
+      "title": "Moniteau Creek near Fayette - low threshold (4.87 ft)",
       "lat": 39.120833,
       "lon": -92.567222,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "warning",
-      "mag": 4.85
-    },
-    {
-      "id": "KILN6",
-      "title": "Great Kills Harbor at Great Kills (IN MLLW) - major (12.41 ft)",
-      "lat": 40.538888888889,
-      "lon": -74.129722222222,
-      "time": "2026-11-29T05:06:00Z",
-      "severity": "critical",
-      "mag": 12.41
+      "mag": 4.87
     },
     {
       "id": "MANI3",
-      "title": "Mill Creek (IN) at Cagles Mill - low threshold (7.51 ft)",
+      "title": "Mill Creek (IN) at Cagles Mill - low threshold (7.53 ft)",
       "lat": 39.4875,
       "lon": -86.9247,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "warning",
-      "mag": 7.51
+      "mag": 7.53
     },
     {
       "id": "MOOV2",
-      "title": "Lake Moomaw at Gathright Dam - low threshold (1564.17 ft)",
+      "title": "Lake Moomaw at Gathright Dam - low threshold (1564.2 ft)",
       "lat": 37.949444444444,
       "lon": -79.959444444444,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "warning",
-      "mag": 1564.17
+      "mag": 1564.2
     },
     {
       "id": "NBRI2",
-      "title": "West Fork North Branch Chicago River at Northbrook - low threshold (0.94 ft)",
+      "title": "West Fork North Branch Chicago River at Northbrook - low threshold (0.98 ft)",
       "lat": 42.138333333333,
       "lon": -87.834722222222,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 0.94
+      "mag": 0.98
     },
     {
       "id": "NHRI3",
-      "title": "Wabash River at New Harmony - low threshold (2.11 ft)",
+      "title": "Wabash River at New Harmony - low threshold (2.02 ft)",
       "lat": 38.130833333333335,
       "lon": -87.9413888888889,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T17:30:00Z",
       "severity": "warning",
-      "mag": 2.11
-    },
-    {
-      "id": "NWPO1",
-      "title": "Tuscarawas River at New Philadelphia - action (4.29 ft)",
-      "lat": 40.480833333333,
-      "lon": -81.448333333333,
-      "time": "2026-11-29T09:00:00Z",
-      "severity": "critical",
-      "mag": 4.29
+      "mag": 2.02
     },
     {
       "id": "OMHN1",
-      "title": "Missouri River at Omaha - low threshold (8.4 ft)",
+      "title": "Missouri River at Omaha - low threshold (8.26 ft)",
       "lat": 41.259054,
       "lon": -95.923221,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 8.4
+      "mag": 8.26
     },
     {
       "id": "PINN4",
-      "title": "Passaic River at Pine Brook - action (18.01 ft)",
+      "title": "Passaic River at Pine Brook - action (18.05 ft)",
       "lat": 40.8625,
       "lon": -74.321666666667,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 18.01
-    },
-    {
-      "id": "PWDM7",
-      "title": "Current River above Powder Mill - low threshold (1.94 ft)",
-      "lat": 37.1855,
-      "lon": -91.1779,
-      "time": "2026-11-29T09:45:00Z",
-      "severity": "warning",
-      "mag": 1.94
+      "mag": 18.05
     },
     {
       "id": "RBXM7",
-      "title": "Roubidoux Creek near Waynesville - low threshold (-0.2 ft)",
+      "title": "Roubidoux Creek near Waynesville - low threshold (-0.12 ft)",
       "lat": 37.79194,
       "lon": -92.18333,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T17:30:00Z",
       "severity": "warning",
-      "mag": -0.2
+      "mag": -0.12
     },
     {
       "id": "RCCM7",
-      "title": "Marmaton River near Richards - low threshold (1.88 ft)",
+      "title": "Marmaton River near Richards - low threshold (1.89 ft)",
       "lat": 37.8647,
       "lon": -94.5822,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "warning",
-      "mag": 1.88
-    },
-    {
-      "id": "SNMM4",
-      "title": "Dowagiac River at Sumnerville - action (6.01 ft)",
-      "lat": 41.9134,
-      "lon": -86.2131,
-      "time": "2026-11-29T08:45:00Z",
-      "severity": "critical",
-      "mag": 6.01
+      "mag": 1.89
     },
     {
       "id": "URVO1",
-      "title": "Stillwater Creek at Uhrichsville - action (9.18 ft)",
+      "title": "Stillwater Creek at Uhrichsville - action (9.16 ft)",
       "lat": 40.390833,
       "lon": -81.3472222222222,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 9.18
+      "mag": 9.16
     },
     {
       "id": "UUUK1",
       "title": "Marmaton River near Uniontown - low threshold (-0.1 ft)",
       "lat": 37.83556,
       "lon": -94.98111,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
       "mag": -0.1
     },
     {
       "id": "VLYM7",
-      "title": "Blackwater River near Valley City - low threshold (2.37 ft)",
+      "title": "Blackwater River near Valley City - low threshold (2.4 ft)",
       "lat": 38.87,
       "lon": -93.621944,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 2.37
-    },
-    {
-      "id": "WCRM7",
-      "title": "Wilson Creek near Springfield - low threshold (0.4 ft)",
-      "lat": 37.168611111111,
-      "lon": -93.370277777778,
-      "time": "2026-11-29T09:00:00Z",
-      "severity": "warning",
-      "mag": 0.4
+      "mag": 2.4
     },
     {
       "id": "WODR1",
-      "title": "Pawcatuck above Wood River Junction - minor (5.04 ft)",
+      "title": "Pawcatuck above Wood River Junction - minor (5.1 ft)",
       "lat": 41.44510024,
       "lon": -71.68089828,
-      "time": "2026-11-29T08:45:00Z",
+      "time": "2026-11-29T17:45:00Z",
       "severity": "critical",
-      "mag": 5.04
+      "mag": 5.1
     },
     {
       "id": "WSTR1",
-      "title": "Pawcatuck at Westerly - action (6.59 ft)",
+      "title": "Pawcatuck at Westerly - action (6.54 ft)",
       "lat": 41.385267,
       "lon": -71.832897,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 6.59
+      "mag": 6.54
     },
     {
       "id": "BRPT2",
-      "title": "Big Sandy Creek (Trinity River Basin) near Bridgeport - low threshold (0.69 ft)",
+      "title": "Big Sandy Creek (Trinity River Basin) near Bridgeport - low threshold (0.72 ft)",
       "lat": 33.231666666667,
       "lon": -97.694444444444,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "warning",
-      "mag": 0.69
+      "mag": 0.72
     },
     {
       "id": "CRMC1",
-      "title": "Carmel River Lagoon   - action (10.53 ft)",
+      "title": "Carmel River Lagoon   - action (10.57 ft)",
       "lat": 36.535277777778,
       "lon": -121.92444444444,
-      "time": "2026-11-29T09:25:00Z",
+      "time": "2026-11-29T18:25:00Z",
       "severity": "critical",
-      "mag": 10.53
+      "mag": 10.57
     },
     {
       "id": "DLLT2",
       "title": "Leon River near DeLeon - low threshold (-0.09 ft)",
       "lat": 32.173611111111,
       "lon": -98.532777777778,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "warning",
       "mag": -0.09
     },
     {
       "id": "EPRT2",
-      "title": "Rio Grande at El Paso (Courchesne Bridge) - low threshold (2.2 ft)",
+      "title": "Rio Grande at El Paso (Courchesne Bridge) - low threshold (2.18 ft)",
       "lat": 31.80319,
       "lon": -106.54131,
-      "time": "2026-11-29T09:05:00Z",
+      "time": "2026-11-29T18:05:00Z",
       "severity": "warning",
-      "mag": 2.2
+      "mag": 2.18
     },
     {
       "id": "MOEA3",
       "title": "Moenkopi Wash near Tuba city - action (26.37 ft)",
       "lat": 36.105,
       "lon": -111.20111111111,
-      "time": "2026-11-29T09:45:00Z",
+      "time": "2026-11-29T18:45:00Z",
       "severity": "critical",
       "mag": 26.37
     },
     {
-      "id": "ACSV2",
-      "title": "Ashville Bridge Creek at Sandbridge Road - action (1.88 ft)",
-      "lat": 36.7317428,
-      "lon": -75.9846634,
-      "time": "2026-11-29T09:35:00Z",
-      "severity": "critical",
-      "mag": 1.88
-    },
-    {
       "id": "ALIN7",
-      "title": "North Fork Alligator River at Gum Neck (in MLLW) - action (1.83 ft)",
+      "title": "North Fork Alligator River at Gum Neck (in MLLW) - action (1.67 ft)",
       "lat": 35.7215,
       "lon": -76.1934,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "critical",
-      "mag": 1.83
-    },
-    {
-      "id": "AMRL1",
-      "title": "Tide Station (LCH) at Amerada Pass - action (2.72 ft)",
-      "lat": 29.449444444444,
-      "lon": -91.338055555556,
-      "time": "2026-11-29T09:24:00Z",
-      "severity": "critical",
-      "mag": 2.72
+      "mag": 1.67
     },
     {
       "id": "ASTF1",
-      "title": "St. Johns River at Astor - major (4.32 ft)",
+      "title": "St. Johns River at Astor - major (4.33 ft)",
       "lat": 29.166666666667,
       "lon": -81.522222222222,
-      "time": "2026-11-29T08:30:00Z",
+      "time": "2026-11-29T17:30:00Z",
       "severity": "critical",
-      "mag": 4.32
+      "mag": 4.33
     },
     {
       "id": "BBCM7",
-      "title": "Bull Creek near Walnut Shade - low threshold (0.93 ft)",
+      "title": "Bull Creek near Walnut Shade - low threshold (0.95 ft)",
       "lat": 36.717777777778,
       "lon": -93.206666666667,
-      "time": "2026-11-29T09:25:00Z",
+      "time": "2026-11-29T18:25:00Z",
       "severity": "warning",
-      "mag": 0.93
+      "mag": 0.95
     },
     {
       "id": "BBLV2",
-      "title": "Back Bay at Back Bay Landing - minor (1.51 ft)",
+      "title": "Back Bay at Back Bay Landing - action (1.25 ft)",
       "lat": 36.590555,
       "lon": -75.992978,
-      "time": "2026-11-29T09:36:00Z",
+      "time": "2026-11-29T18:36:00Z",
       "severity": "critical",
-      "mag": 1.51
-    },
-    {
-      "id": "BEUN7",
-      "title": "N.E. Cape Fear River near Beulaville - action (17.03 ft)",
-      "lat": 34.9368,
-      "lon": -77.8596,
-      "time": "2026-11-29T09:35:00Z",
-      "severity": "critical",
-      "mag": 17.03
+      "mag": 1.25
     },
     {
       "id": "BGCV2",
-      "title": "Beggars Bridge Creek near Dawley Corners - action (1.78 ft)",
+      "title": "Beggars Bridge Creek near Dawley Corners - action (1.53 ft)",
       "lat": 36.679806,
       "lon": -75.984,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:36:00Z",
       "severity": "critical",
-      "mag": 1.78
-    },
-    {
-      "id": "BNCF1",
-      "title": "Tide Gauge at Imperial Boat Ramp (in MHHW) - action (1.21 ft)",
-      "lat": 26.3393,
-      "lon": -81.8056,
-      "time": "2026-11-29T09:29:00Z",
-      "severity": "critical",
-      "mag": 1.21
-    },
-    {
-      "id": "BOAF1",
-      "title": "Bokeelia Back Bay (In MHHW) - action (1.11 ft)",
-      "lat": 26.704196,
-      "lon": -82.164427,
-      "time": "2026-11-29T08:54:00Z",
-      "severity": "critical",
-      "mag": 1.11
-    },
-    {
-      "id": "BPGF1",
-      "title": "Gulf of America Near Bayport (in MHHW) - action (1.65 ft)",
-      "lat": 28.533333333333335,
-      "lon": -82.65027777777777,
-      "time": "2026-11-29T09:00:00Z",
-      "severity": "critical",
-      "mag": 1.65
-    },
-    {
-      "id": "CAYF1",
-      "title": "Cayo Costa State Park (In MHHW) - action (1.02 ft)",
-      "lat": 26.685796,
-      "lon": -82.244514,
-      "time": "2026-11-29T08:54:00Z",
-      "severity": "critical",
-      "mag": 1.02
+      "mag": 1.53
     },
     {
       "id": "CELF1",
-      "title": "Crescent Lake at Crescent City (in NAVD88) - moderate (2.73 ft)",
+      "title": "Crescent Lake at Crescent City (in NAVD88) - moderate (2.65 ft)",
       "lat": 29.43,
       "lon": -81.5055555555556,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "critical",
-      "mag": 2.73
+      "mag": 2.65
     },
     {
       "id": "CHIN7",
-      "title": "N.E. Cape Fear River near Chinquapin - minor (13.08 ft)",
+      "title": "N.E. Cape Fear River near Chinquapin - minor (13.2 ft)",
       "lat": 34.828888888889,
       "lon": -77.832222222222,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "critical",
-      "mag": 13.08
+      "mag": 13.2
     },
     {
       "id": "CHRG1",
-      "title": "Altamaha River near Charlotteville - low threshold (0.87 ft)",
+      "title": "Altamaha River near Charlotteville - low threshold (0.84 ft)",
       "lat": 31.95777777777778,
       "lon": -82.51722222222222,
-      "time": "2026-11-29T09:45:00Z",
+      "time": "2026-11-29T18:45:00Z",
       "severity": "warning",
-      "mag": 0.87
+      "mag": 0.84
     },
     {
       "id": "COCF1",
-      "title": "St. Johns River near Cocoa - major (18.08 ft)",
+      "title": "St. Johns River near Cocoa - major (18.05 ft)",
       "lat": 28.369444444444,
       "lon": -80.872777777778,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "critical",
-      "mag": 18.08
+      "mag": 18.05
     },
     {
-      "id": "CPTF1",
-      "title": "Clam Pass Tramway Bridge (in MHHW) - action (1.08 ft)",
-      "lat": 26.2165,
-      "lon": -81.814,
-      "time": "2026-11-29T08:54:00Z",
+      "id": "CTBN7",
+      "title": "Contentnea Creek near Black Creek - action (14.82 ft)",
+      "lat": 35.6684,
+      "lon": -77.9088,
+      "time": "2026-11-29T18:45:00Z",
       "severity": "critical",
-      "mag": 1.08
+      "mag": 14.82
     },
     {
       "id": "DCSF1",
-      "title": "Dunns Creek State Park Boat Ramp (in MHHW) - moderate (2.17 ft)",
+      "title": "Dunns Creek State Park Boat Ramp (in MHHW) - moderate (2.14 ft)",
       "lat": 29.5508333333333,
       "lon": -81.5725,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
+      "severity": "critical",
+      "mag": 2.14
+    },
+    {
+      "id": "DLAF1",
+      "title": "St. Johns River near Deland - major (6.41 ft)",
+      "lat": 29.008055555556,
+      "lon": -81.382777777778,
+      "time": "2026-11-29T18:30:00Z",
+      "severity": "critical",
+      "mag": 6.41
+    },
+    {
+      "id": "DNZM7",
+      "title": "Current River at Doniphan - low threshold (-0.43 ft)",
+      "lat": 36.621944444444,
+      "lon": -90.8475,
+      "time": "2026-11-29T18:30:00Z",
+      "severity": "warning",
+      "mag": -0.43
+    },
+    {
+      "id": "EGHN7",
+      "title": "Far Creek at Engelhard (in MLLW) - action (2.17 ft)",
+      "lat": 35.5089,
+      "lon": -75.9969,
+      "time": "2026-11-29T18:30:00Z",
       "severity": "critical",
       "mag": 2.17
     },
     {
-      "id": "DLAF1",
-      "title": "St. Johns River near Deland - major (6.38 ft)",
-      "lat": 29.008055555556,
-      "lon": -81.382777777778,
-      "time": "2026-11-29T09:30:00Z",
-      "severity": "critical",
-      "mag": 6.38
-    },
-    {
-      "id": "DNZM7",
-      "title": "Current River at Doniphan - low threshold (-0.62 ft)",
-      "lat": 36.621944444444,
-      "lon": -90.8475,
-      "time": "2026-11-29T09:30:00Z",
-      "severity": "warning",
-      "mag": -0.62
-    },
-    {
-      "id": "EGHN7",
-      "title": "Far Creek at Engelhard (in MLLW) - action (2.29 ft)",
-      "lat": 35.5089,
-      "lon": -75.9969,
-      "time": "2026-11-29T09:30:00Z",
-      "severity": "critical",
-      "mag": 2.29
-    },
-    {
       "id": "ELBA1",
-      "title": "Pea River at Elba (US 84) - low threshold (0.45 ft)",
+      "title": "Pea River at Elba (US 84) - low threshold (0.41 ft)",
       "lat": 31.413333333333,
       "lon": -86.063055555556,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 0.45
-    },
-    {
-      "id": "EPOV2",
-      "title": "Meherrin River at Emporia - action (13.81 ft)",
-      "lat": 36.69,
-      "lon": -77.540833333333,
-      "time": "2026-11-29T09:30:00Z",
-      "severity": "critical",
-      "mag": 13.81
+      "mag": 0.41
     },
     {
       "id": "ERLF1",
       "title": "Santa Fe Lake at Earleton (in NAVD88) - low threshold (137.28 ft)",
       "lat": 29.745,
       "lon": -82.098611111111,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
       "mag": 137.28
     },
     {
-      "id": "FKNV2",
-      "title": "Blackwater River (VA) above Franklin - action (6.88 ft)",
-      "lat": 36.7625,
-      "lon": -76.898611111111,
-      "time": "2026-11-29T08:45:00Z",
+      "id": "ESCF1",
+      "title": "East Side Creek near Lake Ingraham - action (1.16 ft)",
+      "lat": 25.136944444444445,
+      "lon": -81.06444444444445,
+      "time": "2026-11-29T18:15:00Z",
       "severity": "critical",
-      "mag": 6.88
+      "mag": 1.16
     },
     {
-      "id": "FRWL1",
-      "title": "Tide Station (LCH) at Fresh Water Canal Locks - action (3.34 ft)",
-      "lat": 29.555,
-      "lon": -92.304722222222,
-      "time": "2026-11-29T09:36:00Z",
+      "id": "FKNV2",
+      "title": "Blackwater River (VA) above Franklin - action (7.04 ft)",
+      "lat": 36.7625,
+      "lon": -76.898611111111,
+      "time": "2026-11-29T17:45:00Z",
       "severity": "critical",
-      "mag": 3.34
+      "mag": 7.04
     },
     {
       "id": "FWHF1",
-      "title": "Santa Fe River near Fort White (in NAVD88) - low threshold (20.26 ft)",
+      "title": "Santa Fe River near Fort White (in NAVD88) - low threshold (20.27 ft)",
       "lat": 29.848611111111,
       "lon": -82.715277777778,
-      "time": "2026-11-29T08:45:00Z",
+      "time": "2026-11-29T17:45:00Z",
       "severity": "warning",
-      "mag": 20.26
+      "mag": 20.27
     },
     {
       "id": "GENF1",
-      "title": "St. Johns River above Lake Harney - major (13.06 ft)",
+      "title": "St. Johns River above Lake Harney - major (13.03 ft)",
       "lat": 28.713888888889,
       "lon": -81.035555555556,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "critical",
-      "mag": 13.06
+      "mag": 13.03
     },
     {
       "id": "GTWF1",
-      "title": "Georgetown (in NAVD88) - minor (2.74 ft)",
+      "title": "Georgetown (in NAVD88) - minor (2.72 ft)",
       "lat": 29.3866666666667,
       "lon": -81.6408333333333,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "critical",
-      "mag": 2.74
+      "mag": 2.72
     },
     {
       "id": "HOKN7",
-      "title": "Contentnea Creek at Hookerton - action (12.88 ft)",
+      "title": "Contentnea Creek at Hookerton - minor (13.36 ft)",
       "lat": 35.428888888889,
       "lon": -77.5825,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 12.88
-    },
-    {
-      "id": "HPCV2",
-      "title": "Hell Point Creek at Sandbridge Road - action (1.65 ft)",
-      "lat": 36.7329301,
-      "lon": -75.9710622,
-      "time": "2026-11-29T09:50:00Z",
-      "severity": "critical",
-      "mag": 1.65
+      "mag": 13.36
     },
     {
       "id": "HSPF1",
-      "title": "Santa Fe River near High Springs (in NAVD88) - low threshold (30.92 ft)",
+      "title": "Santa Fe River near High Springs (in NAVD88) - low threshold (30.93 ft)",
       "lat": 29.8525,
       "lon": -82.608611111111,
-      "time": "2026-11-29T09:45:00Z",
+      "time": "2026-11-29T18:45:00Z",
       "severity": "warning",
-      "mag": 30.92
+      "mag": 30.93
     },
     {
       "id": "ICSF1",
       "title": "Ichetucknee River below Ichetucknee Springs State Park - US-27 (in NAVD88) - low threshold (14.13 ft)",
       "lat": 29.9525,
       "lon": -82.786111111111,
-      "time": "2026-11-29T08:45:00Z",
+      "time": "2026-11-29T17:45:00Z",
       "severity": "warning",
       "mag": 14.13
     },
     {
+      "id": "IWDF1",
+      "title": "Intracoastal Waterway at Deerfield Island Park (in MHHW) - action (1.11 ft)",
+      "lat": 26.31643,
+      "lon": -80.081029,
+      "time": "2026-11-29T17:54:00Z",
+      "severity": "critical",
+      "mag": 1.11
+    },
+    {
       "id": "KITN7",
-      "title": "Albemarle Sound at Kitty Hawk (in MLLW) - action (1.43 ft)",
+      "title": "Albemarle Sound at Kitty Hawk (in MLLW) - action (1.04 ft)",
       "lat": 36.06071,
       "lon": -75.699941,
-      "time": "2026-11-29T09:50:00Z",
+      "time": "2026-11-29T18:50:00Z",
       "severity": "critical",
-      "mag": 1.43
+      "mag": 1.04
     },
     {
       "id": "KRKF1",
       "title": "Lake Kanturk Outfall at Centerville Road (in NAVD88) - low threshold (73.53 ft)",
       "lat": 30.52678,
       "lon": -84.190717,
-      "time": "2026-11-29T08:15:00Z",
+      "time": "2026-11-29T17:15:00Z",
       "severity": "warning",
       "mag": 73.53
     },
     {
       "id": "KRNF1",
-      "title": "Lake Killarney at McLaughlin Drive (in NAVD88) - low threshold (70.53 ft)",
+      "title": "Lake Killarney at McLaughlin Drive (in NAVD88) - low threshold (70.52 ft)",
       "lat": 30.530726,
       "lon": -84.200935,
-      "time": "2026-11-29T08:00:00Z",
+      "time": "2026-11-29T17:00:00Z",
       "severity": "warning",
-      "mag": 70.53
+      "mag": 70.52
     },
     {
       "id": "LAIF1",
       "title": "Lake Iamonia at Waterfront Drive - low threshold (92.95 ft)",
       "lat": 30.644444444444446,
       "lon": -84.20722222222223,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
       "mag": 92.95
     },
     {
       "id": "LBFF1",
-      "title": "Lake Bradford at Camp Flastacowo (in NAVD88) - low threshold (24.52 ft)",
+      "title": "Lake Bradford at Camp Flastacowo (in NAVD88) - low threshold (24.53 ft)",
       "lat": 30.40142,
       "lon": -84.33806,
-      "time": "2026-11-29T08:15:00Z",
+      "time": "2026-11-29T17:15:00Z",
       "severity": "warning",
-      "mag": 24.52
+      "mag": 24.53
     },
     {
       "id": "LJTF1",
-      "title": "Lake Jackson near Lakeshore Drive (in NAVD88) - low threshold (79.01 ft)",
+      "title": "Lake Jackson near Lakeshore Drive (in NAVD88) - low threshold (79.02 ft)",
       "lat": 30.511098,
       "lon": -84.300095,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "warning",
-      "mag": 79.01
+      "mag": 79.02
     },
     {
       "id": "LLYF1",
-      "title": "Lake Lafayette Outfall at Chaires Crossroad (in NAVD88) - low threshold (41.35 ft)",
+      "title": "Lake Lafayette Outfall at Chaires Crossroad (in NAVD88) - low threshold (41.34 ft)",
       "lat": 30.43191,
       "lon": -84.11794,
-      "time": "2026-11-29T08:20:00Z",
+      "time": "2026-11-29T17:20:00Z",
       "severity": "warning",
-      "mag": 41.35
+      "mag": 41.34
     },
     {
       "id": "LMLF1",
       "title": "Lake Miccosukee at Cypress Landing (in NAVD88) - low threshold (74.58 ft)",
       "lat": 30.562706,
       "lon": -83.99049,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "warning",
       "mag": 74.58
     },
     {
       "id": "LPTF1",
-      "title": "Lake Talquin at Coe Landing Park (in NGVD29) - low threshold (68.58 ft)",
+      "title": "Lake Talquin at Coe Landing Park (in NGVD29) - low threshold (68.59 ft)",
       "lat": 30.4556,
       "lon": -84.483288,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "warning",
-      "mag": 68.58
+      "mag": 68.59
+    },
+    {
+      "id": "LRPF1",
+      "title": "Loxahatchee River 500 ft downstream of US 1 at Jupiter (in MHHW) - action (1.13 ft)",
+      "lat": 26.9478,
+      "lon": -80.0833,
+      "time": "2026-11-29T18:15:00Z",
+      "severity": "critical",
+      "mag": 1.13
     },
     {
       "id": "LRSF1",
-      "title": "St Marks River at Leckinger (in NAVD88) - low threshold (5.42 ft)",
+      "title": "St Marks River at Leckinger (in NAVD88) - low threshold (5.36 ft)",
       "lat": 30.253927,
       "lon": -84.150057,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "warning",
-      "mag": 5.42
+      "mag": 5.36
     },
     {
-      "id": "MCBV2",
-      "title": "Milldam Creek at Blackwater Road - action (1.73 ft)",
-      "lat": 36.5818594,
-      "lon": -76.0757025,
-      "time": "2026-11-29T09:48:00Z",
+      "id": "LXRF1",
+      "title": "Loxahatchee River above Jupiter 5NW (in MHHW) - action (1.45 ft)",
+      "lat": 26.985,
+      "lon": -80.159722222222,
+      "time": "2026-11-29T18:45:00Z",
       "severity": "critical",
-      "mag": 1.73
+      "mag": 1.45
     },
     {
-      "id": "MKLF1",
-      "title": "Tide Station near Manatee Creek on Barnes Sound (in MHHW) - minor (1.11 ft)",
-      "lat": 25.2351879,
-      "lon": -80.430743,
-      "time": "2026-11-29T08:54:00Z",
+      "id": "MGEF1",
+      "title": "Middle River George English Park at Sunrise Blvd (in MHHW) - action (1.28 ft)",
+      "lat": 26.1384,
+      "lon": -80.1175,
+      "time": "2026-11-29T17:54:00Z",
       "severity": "critical",
-      "mag": 1.11
+      "mag": 1.28
     },
     {
       "id": "MLFG1",
-      "title": "Ichawaynochaway Creek at Milford - low threshold (1.46 ft)",
+      "title": "Ichawaynochaway Creek at Milford - low threshold (1.43 ft)",
       "lat": 31.382777777778,
       "lon": -84.546388888889,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 1.46
+      "mag": 1.43
     },
     {
       "id": "MLUL1",
-      "title": "Ouachita River at Monroe - low threshold (18.11 ft)",
+      "title": "Ouachita River at Monroe - low threshold (18.12 ft)",
       "lat": 32.500277777778,
       "lon": -92.119722222222,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 18.11
+      "mag": 18.12
     },
     {
       "id": "NBRF1",
-      "title": "St Marks River above Natural Bridge Road (in NAVD88) - low threshold (9.91 ft)",
+      "title": "St Marks River above Natural Bridge Road (in NAVD88) - low threshold (9.94 ft)",
       "lat": 30.289722,
       "lon": -84.149444,
-      "time": "2026-11-29T08:00:00Z",
+      "time": "2026-11-29T17:00:00Z",
       "severity": "warning",
-      "mag": 9.91
+      "mag": 9.94
     },
     {
       "id": "NLRV2",
-      "title": "North Landing River near Creeds - action (1.73 ft)",
+      "title": "North Landing River near Creeds - action (1.5 ft)",
       "lat": 36.61811,
       "lon": -76.046302,
-      "time": "2026-11-29T09:36:00Z",
+      "time": "2026-11-29T18:24:00Z",
       "severity": "critical",
-      "mag": 1.73
+      "mag": 1.5
     },
     {
       "id": "NRBF1",
-      "title": "New River near Lake Butler (in NAVD88) - action (89.66 ft)",
+      "title": "New River near Lake Butler (in NAVD88) - action (89.59 ft)",
       "lat": 29.998055555556,
       "lon": -82.274166666667,
-      "time": "2026-11-29T09:45:00Z",
+      "time": "2026-11-29T17:45:00Z",
       "severity": "critical",
-      "mag": 89.66
+      "mag": 89.59
+    },
+    {
+      "id": "NRFF1",
+      "title": "New River at Riverwalk Fort Lauderdale (in MHHW) - action (1.12 ft)",
+      "lat": 26.118975,
+      "lon": -80.14848,
+      "time": "2026-11-29T17:54:00Z",
+      "severity": "critical",
+      "mag": 1.12
     },
     {
       "id": "NSBT2",
-      "title": "Neches River at Saltwater Barrier - action (3.44 ft)",
+      "title": "Neches River at Saltwater Barrier - action (3.41 ft)",
       "lat": 30.156666666667,
       "lon": -94.114166666667,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "critical",
-      "mag": 3.44
+      "mag": 3.41
     },
     {
       "id": "NSSN7",
-      "title": "Neuse River at Main St in Seven Springs - action (12.89 ft)",
+      "title": "Neuse River at Main St in Seven Springs - action (13.13 ft)",
       "lat": 35.229375,
       "lon": -77.84627,
-      "time": "2026-11-29T09:40:00Z",
+      "time": "2026-11-29T18:10:00Z",
       "severity": "critical",
-      "mag": 12.89
-    },
-    {
-      "id": "OCBF1",
-      "title": "Outer Clam Bay (in MHHW) - action (1.05 ft)",
-      "lat": 26.124,
-      "lon": -81.8127,
-      "time": "2026-11-29T08:54:00Z",
-      "severity": "critical",
-      "mag": 1.05
+      "mag": 13.13
     },
     {
       "id": "OKRF1",
@@ -832,217 +706,163 @@
     },
     {
       "id": "PCHG1",
-      "title": "Pachitla Creek near Edison - low threshold (3.18 ft)",
+      "title": "Pachitla Creek near Edison - low threshold (3.17 ft)",
       "lat": 31.555,
       "lon": -84.680833333333,
-      "time": "2026-11-29T08:45:00Z",
+      "time": "2026-11-29T17:45:00Z",
       "severity": "warning",
-      "mag": 3.18
+      "mag": 3.17
     },
     {
       "id": "PITF1",
-      "title": "Choctawhatchee River near Pittman (SR 2) - low threshold (8.28 ft)",
+      "title": "Choctawhatchee River near Pittman (SR 2) - low threshold (8.26 ft)",
       "lat": 30.949722222222,
       "lon": -85.843055555556,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 8.28
+      "mag": 8.26
     },
     {
       "id": "POEF1",
-      "title": "Santa Fe River at Poe Springs Pool (in NAVD88) - low threshold (24.49 ft)",
+      "title": "Santa Fe River at Poe Springs Pool (in NAVD88) - low threshold (24.5 ft)",
       "lat": 29.825555555556,
       "lon": -82.648888888889,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 24.49
+      "mag": 24.5
     },
     {
       "id": "RODF1",
-      "title": "Ocklawaha River below Kirkpatrick Dam (in NAVD88) - action (4.57 ft)",
+      "title": "Ocklawaha River below Kirkpatrick Dam (in NAVD88) - action (4.42 ft)",
       "lat": 29.508333333333,
       "lon": -81.804166666667,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "critical",
-      "mag": 4.57
+      "mag": 4.42
     },
     {
       "id": "SAKF1",
-      "title": "Shell Bluff Park (in NAVD88) - moderate (2.74 ft)",
+      "title": "Shell Bluff Park (in NAVD88) - moderate (2.65 ft)",
       "lat": 29.4930555555556,
       "lon": -81.4875,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "critical",
-      "mag": 2.74
+      "mag": 2.65
     },
     {
-      "id": "SINF1",
-      "title": "Tide Station at Eastern Tip of St George Island (in MHHW) - action (2.42 ft)",
-      "lat": 29.77176,
-      "lon": -84.6973,
-      "time": "2026-11-29T08:54:00Z",
+      "id": "SFRF1",
+      "title": "South Fork New River near Secret Woods Nature Center (in MHHW) - action (1.05 ft)",
+      "lat": 26.0887,
+      "lon": -80.182,
+      "time": "2026-11-29T17:54:00Z",
       "severity": "critical",
-      "mag": 2.42
+      "mag": 1.05
     },
     {
       "id": "SJWF1",
-      "title": "St Johns River at Welaka (in MHHW) - minor (1.82 ft)",
+      "title": "St Johns River at Welaka (in MHHW) - minor (1.84 ft)",
       "lat": 29.4791666666667,
       "lon": -81.6755555555556,
-      "time": "2026-11-29T08:54:00Z",
+      "time": "2026-11-29T17:54:00Z",
       "severity": "critical",
-      "mag": 1.82
+      "mag": 1.84
     },
     {
       "id": "SNFF1",
-      "title": "St. Johns River near Sanford - major (9.07 ft)",
+      "title": "St. Johns River near Sanford - major (9.1 ft)",
       "lat": 28.837777777778,
       "lon": -81.324444444444,
-      "time": "2026-11-29T08:30:00Z",
+      "time": "2026-11-29T17:30:00Z",
       "severity": "critical",
-      "mag": 9.07
+      "mag": 9.1
     },
     {
       "id": "SPBN7",
-      "title": "Contentnea Creek at Speights Bridge - action (18.25 ft)",
+      "title": "Contentnea Creek at Speights Bridge - action (18.13 ft)",
       "lat": 35.5546,
       "lon": -77.75134,
-      "time": "2026-11-29T09:35:00Z",
+      "time": "2026-11-29T18:35:00Z",
       "severity": "critical",
-      "mag": 18.25
+      "mag": 18.13
     },
     {
       "id": "SPDN7",
-      "title": "Deep Creek at Dickens Rd - action (11.16 ft)",
+      "title": "Deep Creek at Dickens Rd - action (11.13 ft)",
       "lat": 35.9739,
       "lon": -77.4518,
-      "time": "2026-11-29T09:35:00Z",
+      "time": "2026-11-29T18:05:00Z",
       "severity": "critical",
-      "mag": 11.16
+      "mag": 11.13
     },
     {
       "id": "SRCN7",
-      "title": "Six Runs Creek at US 421 - minor (11.07 ft)",
+      "title": "Six Runs Creek at US 421 - action (10.53 ft)",
       "lat": 34.845,
       "lon": -78.259,
-      "time": "2026-11-29T09:10:00Z",
+      "time": "2026-11-29T18:10:00Z",
       "severity": "critical",
-      "mag": 11.07
+      "mag": 10.53
     },
     {
       "id": "STEF1",
-      "title": "Steinhatchee River near Cross City - low threshold (11.26 ft)",
+      "title": "Steinhatchee River near Cross City - low threshold (11.25 ft)",
       "lat": 29.786388888889,
       "lon": -83.321666666667,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 11.26
-    },
-    {
-      "id": "TNMF1",
-      "title": "Tide Gauge at Tarpon Point Marina (In MHHW) - action (1.06 ft)",
-      "lat": 26.537609,
-      "lon": -81.998759,
-      "time": "2026-11-29T08:54:00Z",
-      "severity": "critical",
-      "mag": 1.06
-    },
-    {
-      "id": "VCPL1",
-      "title": "Tide Station (LCH) at Vermilion Bay near Cypremort Point - action (3.45 ft)",
-      "lat": 29.7130555555556,
-      "lon": -91.8802777777778,
-      "time": "2026-11-29T09:15:00Z",
-      "severity": "critical",
-      "mag": 3.45
+      "mag": 11.25
     },
     {
       "id": "WCKG1",
-      "title": "West Chickamauga Creek at GA 146 near Lakeview - low threshold (0.89 ft)",
+      "title": "West Chickamauga Creek at GA 146 near Lakeview - low threshold (0.85 ft)",
       "lat": 34.957222222222,
       "lon": -85.205555555556,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "warning",
-      "mag": 0.89
+      "mag": 0.85
     },
     {
-      "id": "WICV2",
-      "title": "Witch's Creek at Muddy Creek Road - action (1.64 ft)",
-      "lat": 36.7092533,
-      "lon": -75.9881648,
-      "time": "2026-11-29T09:35:00Z",
+      "id": "WLON7",
+      "title": "Cape Fear River at Wilmington (IN MLLW) - action (5.46 ft)",
+      "lat": 34.226666666667,
+      "lon": -77.953333333333,
+      "time": "2026-11-29T18:30:00Z",
       "severity": "critical",
-      "mag": 1.64
+      "mag": 5.46
     },
     {
       "id": "WNDN7",
-      "title": "Cashie River near Windsor - action (7.58 ft)",
+      "title": "Cashie River near Windsor - action (7.35 ft)",
       "lat": 36.048055555556,
       "lon": -76.984166666667,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "critical",
-      "mag": 7.58
-    },
-    {
-      "id": "WNIV2",
-      "title": "West Neck Creek at Indian River Road - action (1.73 ft)",
-      "lat": 36.7210007,
-      "lon": -76.0336844,
-      "time": "2026-11-29T09:35:00Z",
-      "severity": "critical",
-      "mag": 1.73
-    },
-    {
-      "id": "WNRV2",
-      "title": "West Neck Creek at West Neck Road - action (1.8 ft)",
-      "lat": 36.695287,
-      "lon": -76.0410214,
-      "time": "2026-11-29T09:36:00Z",
-      "severity": "critical",
-      "mag": 1.8
-    },
-    {
-      "id": "WWCF1",
-      "title": "Chipola River near Wewahitchka (Lands Landing) - low threshold (10.97 ft)",
-      "lat": 30.088333333333,
-      "lon": -85.178888888889,
-      "time": "2026-11-29T09:00:00Z",
-      "severity": "warning",
-      "mag": 10.97
+      "mag": 7.35
     },
     {
       "id": "WWCG1",
-      "title": "Flint River (GA) at Lake Blackshear - low threshold (233.45 ft)",
+      "title": "Flint River (GA) at Lake Blackshear - low threshold (233.42 ft)",
       "lat": 31.845277777778,
       "lon": -83.940833333333,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T17:00:00Z",
       "severity": "warning",
-      "mag": 233.45
-    },
-    {
-      "id": "CCSA2",
-      "title": "Campbell Creek near Spenard - moderate (22.52 ft)",
-      "lat": 61.1388906,
-      "lon": -149.9255337,
-      "time": "2026-11-29T09:30:00Z",
-      "severity": "critical",
-      "mag": 22.52
+      "mag": 233.42
     },
     {
       "id": "COAP4",
-      "title": "Rio Coamo at Coamo - low threshold (4.24 ft)",
+      "title": "Rio Coamo at Coamo - low threshold (4.27 ft)",
       "lat": 18.08152279,
       "lon": -66.3544338,
-      "time": "2026-11-29T09:00:00Z",
+      "time": "2026-11-29T18:00:00Z",
       "severity": "warning",
-      "mag": 4.24
+      "mag": 4.27
     },
     {
       "id": "MORP4",
       "title": "Rio Grande De Manati at HWY 115 nr Morovis - low threshold (2.83 ft)",
       "lat": 18.29745293,
       "lon": -66.40961487,
-      "time": "2026-11-29T09:15:00Z",
+      "time": "2026-11-29T18:15:00Z",
       "severity": "warning",
       "mag": 2.83
     },
@@ -1051,9 +871,27 @@
       "title": "Rio Guadiana near Guadiana - low threshold (1.61 ft)",
       "lat": 18.29941118,
       "lon": -66.2281929,
-      "time": "2026-11-29T09:30:00Z",
+      "time": "2026-11-29T18:30:00Z",
       "severity": "warning",
       "mag": 1.61
+    },
+    {
+      "id": "SJNP4",
+      "title": "San Juan, La Puntilla Tide Gauge (in MLLW) - minor (2.46 ft)",
+      "lat": 18.4617,
+      "lon": -66.1167,
+      "time": "2026-11-29T18:24:00Z",
+      "severity": "critical",
+      "mag": 2.46
+    },
+    {
+      "id": "TRUP4",
+      "title": "Rio Grande De Loiza below Dam - low threshold (2.64 ft)",
+      "lat": 18.3402753,
+      "lon": -66.00558468,
+      "time": "2026-11-29T17:45:00Z",
+      "severity": "warning",
+      "mag": 2.64
     }
   ]
 }
