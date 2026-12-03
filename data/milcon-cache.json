@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:50:14.083Z",
+  "updated": "2026-12-03T05:59:36.128Z",
   "events": [
     {
       "id": "N6247320F5226",
@@ -11,8 +11,8 @@
       "costFormatted": "$855.6M",
       "subcategory": "Installation, CA | Scope: DESIGN-BUILD SOUTH AIRFEILD MCON PROJECTS CHINA LAKE, CALIFORNIA",
       "coords": [
-        35.790957019171415,
-        -119.3214761075043
+        35.885632248916096,
+        -119.33114319289363
       ],
       "time": "",
       "severity": "critical",
@@ -29,8 +29,8 @@
       "costFormatted": "$408.7M",
       "subcategory": "Installation, NC | Scope: HURRICANE FLORENCE RECOVERY MILCON PACKAGE 7",
       "coords": [
-        35.60418590667733,
-        -79.71393584066948
+        35.71444235793503,
+        -79.70763417141063
       ],
       "time": "",
       "severity": "critical",
@@ -47,8 +47,8 @@
       "costFormatted": "$400.0M",
       "subcategory": "Installation, NJ | Scope: ACCELERATED DESIGN-BUILD TO BUDGET CONSTRUCT BARRACKS, MULTI-USE TRAINING FACILITY, G",
       "coords": [
-        39.910623199150095,
-        -74.22272319234831
+        40.027243859982256,
+        -74.2302517683555
       ],
       "time": "",
       "severity": "critical",
@@ -65,8 +65,8 @@
       "costFormatted": "$331.6M",
       "subcategory": "Installation, MD | Scope: BASE BID PHASE 1 P3021 HANGAR 21 COMPLEX",
       "coords": [
-        38.99028084637107,
-        -77.18408444392276
+        39.079648880178205,
+        -76.54543966817988
       ],
       "time": "",
       "severity": "critical",
@@ -77,14 +77,14 @@
       "id": "W912EP22C0008",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: 4CONTRACTOR JV ($294.1M)",
+      "title": "MILCON: 4CONTRACTOR JV ($298.1M)",
       "projectName": "DESIGN-BID-BUILD CONSTRUCTION CONTRACT IN SUPPORT OF PUERTO RICO AR...",
-      "cost": 294094886.5,
-      "costFormatted": "$294.1M",
+      "cost": 298052967.04,
+      "costFormatted": "$298.1M",
       "subcategory": "Installation, PR | Scope: DESIGN-BID-BUILD CONSTRUCTION CONTRACT IN SUPPORT OF PUERTO RICO ARMY NATIONAL GUARD ",
       "coords": [
-        18.347228046979723,
-        -66.76395583169332
+        17.823582700378882,
+        -66.33998035419104
       ],
       "time": "",
       "severity": "critical",
@@ -101,8 +101,8 @@
       "costFormatted": "$288.4M",
       "subcategory": "Installation, NC | Scope: THE F35 SUSTAINMENT CENTER IS A 255,461 SF DEPOT LEVEL HANGAR TO SUPPORT (20) F-35 AI",
       "coords": [
-        35.534806089929184,
-        -79.54604416169437
+        36.025523375164774,
+        -80.00907305943483
       ],
       "time": "",
       "severity": "critical",
@@ -119,8 +119,8 @@
       "costFormatted": "$271.8M",
       "subcategory": "Installation, FL | Scope: WEG AC MAINTENANCE HANGAR TWO-PHASE DESIGN-BUILD OF ZONE 3 WEG HQ-MAINTENANCE HANGAR ",
       "coords": [
-        27.564817575692548,
-        -82.03035327703527
+        27.39520038455321,
+        -82.04189153402392
       ],
       "time": "",
       "severity": "critical",
@@ -137,8 +137,8 @@
       "costFormatted": "$250.7M",
       "subcategory": "Installation, GA | Scope: TRAINEE BARRACKS COMPLEXES, BRIGADE HEADQUARTERS AND PARADE FIELD",
       "coords": [
-        32.82021530798098,
-        -83.34569544717834
+        32.758436349398735,
+        -83.46754720487742
       ],
       "time": "",
       "severity": "critical",
@@ -155,8 +155,8 @@
       "costFormatted": "$240.0M",
       "subcategory": "Installation, NC | Scope: P197 DB AIRCRAFT MAINTENANCE HANGAR - BASE PRICE AND OPTIONS",
       "coords": [
-        35.38733393053366,
-        -79.43473557509765
+        35.295193703057556,
+        -80.01430172002905
       ],
       "time": "",
       "severity": "critical",
@@ -173,8 +173,8 @@
       "costFormatted": "$239.7M",
       "subcategory": "Installation, NC | Scope: HURRICANE FLORENCE RECOVERY MILCON PACKAGE 3",
       "coords": [
-        35.274560316567005,
-        -79.8032988055352
+        35.42347363201891,
+        -79.81194405754694
       ],
       "time": "",
       "severity": "critical",
@@ -191,8 +191,8 @@
       "costFormatted": "$228.4M",
       "subcategory": "Installation, NC | Scope: BASE PRICE  P199, AIRCRAFT HANGAR AND P235 FLIGHTLINE UTILITIES",
       "coords": [
-        35.641621279658864,
-        -79.57589624114456
+        35.91611112620392,
+        -80.07514863002551
       ],
       "time": "",
       "severity": "critical",
@@ -209,8 +209,8 @@
       "costFormatted": "$213.4M",
       "subcategory": "Installation, LA | Scope: FORT POLK BARRACKS AND CENTRAL ENERGY PLANTS",
       "coords": [
-        31.48846667061863,
-        -91.61236874760513
+        31.31839627341233,
+        -92.16477280201553
       ],
       "time": "",
       "severity": "critical",
@@ -227,8 +227,8 @@
       "costFormatted": "$194.7M",
       "subcategory": "Installation, NC | Scope: BASE BID",
       "coords": [
-        35.43009807578475,
-        -79.75073528253928
+        35.84227802605622,
+        -79.79287315613558
       ],
       "time": "",
       "severity": "critical",
@@ -239,19 +239,37 @@
       "id": "W9126G23C0017",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: GUYCO INC ($188.3M)",
+      "title": "MILCON: GUYCO INC ($188.4M)",
       "projectName": "9400 BLOCK HAMMERHEAD BARRACKS RENOVATIONS (DESIGN-BUILD), FORT CAV...",
-      "cost": 188298336,
-      "costFormatted": "$188.3M",
+      "cost": 188432077,
+      "costFormatted": "$188.4M",
       "subcategory": "Installation, TX | Scope: 9400 BLOCK HAMMERHEAD BARRACKS RENOVATIONS (DESIGN-BUILD), FORT CAVAZOS, TEXAS",
       "coords": [
-        31.13004378466955,
-        -97.7732559376084
+        31.13253709229807,
+        -97.76142026594708
       ],
       "time": "",
       "severity": "critical",
       "mag": 5,
       "link": "https://www.usaspending.gov/award/W9126G23C0017"
+    },
+    {
+      "id": "N6247324F4252",
+      "type": "programs",
+      "topCategory": "contingency",
+      "title": "MILCON: HARPER CONSTRUCTION COMPANY, INC. ($186.0M)",
+      "projectName": "P-201 DBB MACC TO JSF HANGAR MCAS MIRAMAR, CA",
+      "cost": 185971227.47,
+      "costFormatted": "$186.0M",
+      "subcategory": "Installation, CA | Scope: P-201 DBB MACC TO JSF HANGAR MCAS MIRAMAR, CA",
+      "coords": [
+        36.46876644406814,
+        -119.99890779814551
+      ],
+      "time": "",
+      "severity": "critical",
+      "mag": 5,
+      "link": "https://www.usaspending.gov/award/N6247324F4252"
     },
     {
       "id": "W912DS13C0032",
@@ -263,8 +281,8 @@
       "costFormatted": "$185.6M",
       "subcategory": "Installation, NY | Scope: CONSTRUCTION OF NEW CADET BARRACKS AT USMA WEST POINT, NY. IGF::OT::IGF",
       "coords": [
-        42.51163193789049,
-        -74.7787641756956
+        42.42598074366397,
+        -75.16401504935843
       ],
       "time": "",
       "severity": "critical",
@@ -272,58 +290,22 @@
       "link": "https://www.usaspending.gov/award/W912DS13C0032"
     },
     {
-      "id": "N6247324F4252",
-      "type": "programs",
-      "topCategory": "contingency",
-      "title": "MILCON: HARPER CONSTRUCTION COMPANY, INC. ($184.4M)",
-      "projectName": "P-201 DBB MACC TO JSF HANGAR MCAS MIRAMAR, CA",
-      "cost": 184442251.47,
-      "costFormatted": "$184.4M",
-      "subcategory": "Installation, CA | Scope: P-201 DBB MACC TO JSF HANGAR MCAS MIRAMAR, CA",
-      "coords": [
-        35.977741879332676,
-        -119.3259454448991
-      ],
-      "time": "",
-      "severity": "critical",
-      "mag": 5,
-      "link": "https://www.usaspending.gov/award/N6247324F4252"
-    },
-    {
       "id": "N4425525C1500",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: CONTRACK WATTS INC ($183.0M)",
+      "title": "MILCON: CONTRACK WATTS INC ($183.5M)",
       "projectName": "MILCON P859 DBB CVN 78 AIRCRAFT CARRIER ELECTRICAL UPGRADE FOR VARI...",
-      "cost": 182997000,
-      "costFormatted": "$183.0M",
+      "cost": 183460071.46,
+      "costFormatted": "$183.5M",
       "subcategory": "Installation, WA | Scope: MILCON P859 DBB CVN 78 AIRCRAFT CARRIER ELECTRICAL UPGRADE FOR VARIOUS SUBSTATION LOC",
       "coords": [
-        47.25678472175907,
-        -121.31882966189356
+        47.78200064578633,
+        -121.48384686813336
       ],
       "time": "",
       "severity": "critical",
       "mag": 5,
       "link": "https://www.usaspending.gov/award/N4425525C1500"
-    },
-    {
-      "id": "N6247324F4235",
-      "type": "programs",
-      "topCategory": "contingency",
-      "title": "MILCON: CLARK CONSTRUCTION GROUP - CALIFORNIA, LP ($181.5M)",
-      "projectName": "P-351 F-35C AIRCRAFT MAINTENANCE HANGAR, NAS LEMOORE, CA",
-      "cost": 181504337.35,
-      "costFormatted": "$181.5M",
-      "subcategory": "Installation, CA | Scope: P-351 F-35C AIRCRAFT MAINTENANCE HANGAR, NAS LEMOORE, CA",
-      "coords": [
-        35.751027537659105,
-        -119.88607590455238
-      ],
-      "time": "",
-      "severity": "critical",
-      "mag": 5,
-      "link": "https://www.usaspending.gov/award/N6247324F4235"
     },
     {
       "id": "N0002423C5530",
@@ -335,13 +317,31 @@
       "costFormatted": "$178.0M",
       "subcategory": "Installation, WV | Scope: UKRAINE. ABL FACILITY CONSTRUCTION, EQUIPMENT, AND MANAGEMENT",
       "coords": [
-        38.160032991945805,
-        -80.6509195358203
+        38.1163294650849,
+        -80.78121259227676
       ],
       "time": "",
       "severity": "critical",
       "mag": 5,
       "link": "https://www.usaspending.gov/award/N0002423C5530"
+    },
+    {
+      "id": "N6247324F4235",
+      "type": "programs",
+      "topCategory": "contingency",
+      "title": "MILCON: CLARK CONSTRUCTION GROUP - CALIFORNIA, LP ($177.4M)",
+      "projectName": "P-351 F-35C AIRCRAFT MAINTENANCE HANGAR, NAS LEMOORE, CA",
+      "cost": 177407054.35,
+      "costFormatted": "$177.4M",
+      "subcategory": "Installation, CA | Scope: P-351 F-35C AIRCRAFT MAINTENANCE HANGAR, NAS LEMOORE, CA",
+      "coords": [
+        36.162367513880504,
+        -119.4179158060545
+      ],
+      "time": "",
+      "severity": "critical",
+      "mag": 5,
+      "link": "https://www.usaspending.gov/award/N6247324F4235"
     },
     {
       "id": "N4008520C0044",
@@ -353,8 +353,8 @@
       "costFormatted": "$168.9M",
       "subcategory": "Installation, NC | Scope: DESIGN-BUILD (DB) HURRICANE FLORENCE RECOVERY MILCON PACKAGE 2, HQ FACILITIES AT MARI",
       "coords": [
-        35.647929105601925,
-        -79.79458648126565
+        35.7401078868381,
+        -80.00507618840497
       ],
       "time": "",
       "severity": "critical",
@@ -365,14 +365,14 @@
       "id": "N6247325F4487",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: CLARK CONSTRUCTION GROUP - CALIFORNIA, LP ($166.5M)",
+      "title": "MILCON: CLARK CONSTRUCTION GROUP - CALIFORNIA, LP ($167.3M)",
       "projectName": "P025-MQ 25 SQUADRON HANGAR AT NBVC",
-      "cost": 166469147.99,
-      "costFormatted": "$166.5M",
+      "cost": 167317468.99,
+      "costFormatted": "$167.3M",
       "subcategory": "Installation, CA | Scope: P025-MQ 25 SQUADRON HANGAR AT NBVC",
       "coords": [
-        36.19528734419527,
-        -119.92889133771197
+        36.42952013797632,
+        -119.45805327201103
       ],
       "time": "",
       "severity": "critical",
@@ -389,8 +389,8 @@
       "costFormatted": "$160.5M",
       "subcategory": "Installation, NC | Scope: HURRICANE FLORENCE RECOVERY MILCON PACKAGE 1, P162F, PP254F, P246F, P142F,&P130F.",
       "coords": [
-        35.90911409819679,
-        -80.17335625829142
+        35.36814430723168,
+        -79.95455983663682
       ],
       "time": "",
       "severity": "critical",
@@ -407,8 +407,8 @@
       "costFormatted": "$158.2M",
       "subcategory": "Installation, HI | Scope: RECOVERYPROJECT#::5014::RP#  CONSTRUCTION OF THE NOAA PRC AT FORD ISLAND, PEARL HARBO",
       "coords": [
-        21.003770552631266,
-        -157.75003510946263
+        21.315949255731116,
+        -157.78672273107057
       ],
       "time": "",
       "severity": "critical",
@@ -425,8 +425,8 @@
       "costFormatted": "$157.7M",
       "subcategory": "Installation, NC | Scope: P688 APRON EXPANSION, PHASE II, P311 PARALLEL TAXIWAY, P683 HANGAR, P687 MV-22 MAINTE",
       "coords": [
-        35.394873932447005,
-        -80.08059051102374
+        35.91175575264123,
+        -79.7041865924193
       ],
       "time": "",
       "severity": "critical",
@@ -443,8 +443,8 @@
       "costFormatted": "$156.1M",
       "subcategory": "Installation, SC | Scope: P440 / 441 RECRUIT BARRACKS, MARINE CORPS RECRUIT DEPOT, PARRIS ISLAND, SC",
       "coords": [
-        34.09342278207372,
-        -80.6935525183896
+        33.9877909573138,
+        -81.15241349625369
       ],
       "time": "",
       "severity": "critical",
@@ -461,8 +461,8 @@
       "costFormatted": "$155.9M",
       "subcategory": "Installation, KS | Scope: IGF::OT::IGF PROJECT REQUIRES THE CONSTRUCTION OF A 2-BAY CORROSION CONTROL/FUEL CELL",
       "coords": [
-        38.851362811174724,
-        -96.36074632296709
+        38.73085932977887,
+        -96.41830254317786
       ],
       "time": "",
       "severity": "critical",
@@ -479,13 +479,31 @@
       "costFormatted": "$150.5M",
       "subcategory": "Installation, CA | Scope: IGF::OT::IGF FIRM-FIXED PRICE, DESIGN BID BUILD, P198&P203 CONSTRUCTION OF F-35 AIRCR",
       "coords": [
-        36.24298480005635,
-        -119.49012631478618
+        35.972959143459896,
+        -119.95400230281136
       ],
       "time": "",
       "severity": "critical",
       "mag": 5,
       "link": "https://www.usaspending.gov/award/N6247318C4605"
+    },
+    {
+      "id": "W912PL24C0019",
+      "type": "programs",
+      "topCategory": "contingency",
+      "title": "MILCON: KORTE CONSTRUCTION COMPANY ($150.0M)",
+      "projectName": "DISASTER RESILIENCY PROGRAM (DRP) PHASE 1",
+      "cost": 150021729.25,
+      "costFormatted": "$150.0M",
+      "subcategory": "Installation, NV | Scope: DISASTER RESILIENCY PROGRAM (DRP) PHASE 1",
+      "coords": [
+        38.69699031160526,
+        -117.39694454539912
+      ],
+      "time": "",
+      "severity": "critical",
+      "mag": 5,
+      "link": "https://www.usaspending.gov/award/W912PL24C0019"
     },
     {
       "id": "FA890323F0060",
@@ -497,8 +515,8 @@
       "costFormatted": "$149.4M",
       "subcategory": "Installation, CA | Scope: THE CONTRACTOR MUST CONSTRUCT A NEW MULTI-BAY AIRCRAFT HANGAR OF APPROXIMATELY 130,00",
       "coords": [
-        35.95148772770246,
-        -119.96968974844287
+        36.200326639933536,
+        -120.03968565904327
       ],
       "time": "",
       "severity": "critical",
@@ -515,31 +533,13 @@
       "costFormatted": "$149.4M",
       "subcategory": "Installation, OK | Scope: DESIGN AND CONSTRUCTION OF THE KC-46A MAINTENANCE HANGAR AT TINKER AFB, OKLAHOMA.",
       "coords": [
-        35.952103631589495,
-        -97.02411362625482
+        35.822309290447116,
+        -96.98509535750682
       ],
       "time": "",
       "severity": "critical",
       "mag": 5,
       "link": "https://www.usaspending.gov/award/W912BV23C0002"
-    },
-    {
-      "id": "W912PL24C0019",
-      "type": "programs",
-      "topCategory": "contingency",
-      "title": "MILCON: KORTE CONSTRUCTION COMPANY ($149.1M)",
-      "projectName": "DISASTER RESILIENCY PROGRAM (DRP) PHASE 1",
-      "cost": 149093042.25,
-      "costFormatted": "$149.1M",
-      "subcategory": "Installation, NV | Scope: DISASTER RESILIENCY PROGRAM (DRP) PHASE 1",
-      "coords": [
-        38.591229541509136,
-        -117.313193352302
-      ],
-      "time": "",
-      "severity": "critical",
-      "mag": 5,
-      "link": "https://www.usaspending.gov/award/W912PL24C0019"
     },
     {
       "id": "W9128A11C0004",
@@ -551,8 +551,8 @@
       "costFormatted": "$146.4M",
       "subcategory": "Installation, HI | Scope: FY09 DESIGN AND CONSTRUCT SOUTH RANGE PROJECTS, SCHOFIELD BARRACKS, OAHU, HAWAII",
       "coords": [
-        21.51825092328649,
-        -158.04911967227852
+        21.49005149827448,
+        -158.07757015636292
       ],
       "time": "",
       "severity": "critical",
@@ -563,14 +563,14 @@
       "id": "W9123620C2025",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: BALFOUR BEATTY CONSTRUCTION, LLC ($144.2M)",
+      "title": "MILCON: BALFOUR BEATTY CONSTRUCTION, LLC ($144.9M)",
       "projectName": "CONSTRUCTION OF THE BATTALION COMPLEX OPERATIONS BUILDING (PHASE 2)...",
-      "cost": 144184993.98,
-      "costFormatted": "$144.2M",
+      "cost": 144870860.98,
+      "costFormatted": "$144.9M",
       "subcategory": "Installation, VA | Scope: CONSTRUCTION OF THE BATTALION COMPLEX OPERATIONS BUILDING (PHASE 2) AND HANGAR FACILI",
       "coords": [
-        38.06444534420997,
-        -77.7618254415538
+        38.158872631966986,
+        -78.40743559323724
       ],
       "time": "",
       "severity": "critical",
@@ -587,8 +587,8 @@
       "costFormatted": "$142.6M",
       "subcategory": "Installation, WI | Scope: FT MCCOY BARRACKS ASSESSMENT AND REPAIRS, FORT MCCOY, WI",
       "coords": [
-        43.96855651091251,
-        -89.59582633539989
+        44.61910637468649,
+        -89.96223974698273
       ],
       "time": "",
       "severity": "critical",
@@ -599,14 +599,14 @@
       "id": "W9128F24C0013",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: CONTI FEDERAL SERVICES, LLC ($141.3M)",
+      "title": "MILCON: CONTI FEDERAL SERVICES, LLC ($141.4M)",
       "projectName": "CONSTRUCT B-21 PHASE MAINTENANCE HANGAR AT ELLSWORTH AFB",
-      "cost": 141259202.41,
-      "costFormatted": "$141.3M",
+      "cost": 141360392.41,
+      "costFormatted": "$141.4M",
       "subcategory": "Installation, SD | Scope: CONSTRUCT B-21 PHASE MAINTENANCE HANGAR AT ELLSWORTH AFB",
       "coords": [
-        44.60865742348283,
-        -99.22738095937095
+        43.911748922515955,
+        -99.49817947492879
       ],
       "time": "",
       "severity": "critical",
@@ -623,8 +623,8 @@
       "costFormatted": "$140.0M",
       "subcategory": "Installation, US | Scope: THIS PROJECT IS TO CONSTRUCT A MARINE CORPS BARRACKS COMPLEX CONSISTING OF TWO BUILDI",
       "coords": [
-        26.36157234637524,
-        127.75817277547968
+        26.368521497739913,
+        127.76270206834978
       ],
       "time": "",
       "severity": "critical",
@@ -635,14 +635,14 @@
       "id": "W9128F21C0045",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: WALSH FEDERAL LLC ($139.1M)",
+      "title": "MILCON: WALSH FEDERAL LLC ($139.5M)",
       "projectName": "CONSTRUCT LO HANGAR",
-      "cost": 139129584.52,
-      "costFormatted": "$139.1M",
+      "cost": 139544211.52,
+      "costFormatted": "$139.5M",
       "subcategory": "Installation, SD | Scope: CONSTRUCT LO HANGAR",
       "coords": [
-        44.244013591665464,
-        -99.34688586487712
+        44.19426233061584,
+        -99.55921386707905
       ],
       "time": "",
       "severity": "critical",
@@ -650,17 +650,35 @@
       "link": "https://www.usaspending.gov/award/W9128F21C0045"
     },
     {
+      "id": "W912QR25C0022",
+      "type": "programs",
+      "topCategory": "contingency",
+      "title": "MILCON: HARPER CONSTRUCTION COMPANY, INC. ($139.3M)",
+      "projectName": "CONSTRUCTION OF A NEW KC-46A TWO BAY MAINTENANCE HANGAR AND FUSELAG...",
+      "cost": 139297062.58,
+      "costFormatted": "$139.3M",
+      "subcategory": "Installation, CA | Scope: CONSTRUCTION OF A NEW KC-46A TWO BAY MAINTENANCE HANGAR AND FUSELAGE TRAINER AT MARCH",
+      "coords": [
+        36.215622442892375,
+        -119.62908252688906
+      ],
+      "time": "",
+      "severity": "critical",
+      "mag": 5,
+      "link": "https://www.usaspending.gov/award/W912QR25C0022"
+    },
+    {
       "id": "W9128F23C0009",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: FEDERAL CONTRACTING INC ($137.1M)",
+      "title": "MILCON: FEDERAL CONTRACTING INC ($137.2M)",
       "projectName": "MINOT HELO OPS FACILITY CONSTRUCTION, MINOT AFB, ND.",
-      "cost": 137148194.3,
-      "costFormatted": "$137.1M",
+      "cost": 137187857.3,
+      "costFormatted": "$137.2M",
       "subcategory": "Installation, ND | Scope: MINOT HELO OPS FACILITY CONSTRUCTION, MINOT AFB, ND.",
       "coords": [
-        47.2187068132585,
-        -99.70747105872925
+        47.19812654097729,
+        -99.41738665682901
       ],
       "time": "",
       "severity": "critical",
@@ -677,8 +695,8 @@
       "costFormatted": "$135.1M",
       "subcategory": "Installation, WY | Scope: CONSTRUCT HELO/TRF OPS/AMU AND ALERT FAC",
       "coords": [
-        42.624477183619376,
-        -107.60494252497482
+        43.05643539988404,
+        -107.31518817650252
       ],
       "time": "",
       "severity": "critical",
@@ -686,35 +704,17 @@
       "link": "https://www.usaspending.gov/award/W9128F22C0029"
     },
     {
-      "id": "W912QR25C0022",
-      "type": "programs",
-      "topCategory": "contingency",
-      "title": "MILCON: HARPER CONSTRUCTION COMPANY, INC. ($133.6M)",
-      "projectName": "CONSTRUCTION OF A NEW KC-46A TWO BAY MAINTENANCE HANGAR AND FUSELAG...",
-      "cost": 133621756.58,
-      "costFormatted": "$133.6M",
-      "subcategory": "Installation, CA | Scope: CONSTRUCTION OF A NEW KC-46A TWO BAY MAINTENANCE HANGAR AND FUSELAGE TRAINER AT MARCH",
-      "coords": [
-        36.361790675958396,
-        -119.9984411209535
-      ],
-      "time": "",
-      "severity": "critical",
-      "mag": 5,
-      "link": "https://www.usaspending.gov/award/W912QR25C0022"
-    },
-    {
       "id": "W9127S24F0100",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: KGJJ ENGINEERING SOLUTIONS, LLC ($131.6M)",
+      "title": "MILCON: KGJJ ENGINEERING SOLUTIONS, LLC ($131.8M)",
       "projectName": "DESIGN BUILD CONSTRUCTION SERVICES + INITIAL OUTFITTING OF MEDICAL ...",
-      "cost": 131553741.7,
-      "costFormatted": "$131.6M",
+      "cost": 131762809.7,
+      "costFormatted": "$131.8M",
       "subcategory": "Installation, HI | Scope: DESIGN BUILD CONSTRUCTION SERVICES + INITIAL OUTFITTING OF MEDICAL FURNITURE AND EQUI",
       "coords": [
-        21.485878534001895,
-        -158.0659312229315
+        21.487014492559847,
+        -158.0415552252196
       ],
       "time": "",
       "severity": "critical",
@@ -731,8 +731,8 @@
       "costFormatted": "$129.4M",
       "subcategory": "Installation, MO | Scope: FLW AIT BARRACKS PHASE 2",
       "coords": [
-        38.077300116107615,
-        -92.65846533495164
+        38.45218604592971,
+        -92.31887796207586
       ],
       "time": "",
       "severity": "critical",
@@ -749,8 +749,8 @@
       "costFormatted": "$129.2M",
       "subcategory": "Installation, OK | Scope: IGF::OT::IGF CONSTRUCT KC-46A TWO BAY HANGAR AT TINKER AFB, OK",
       "coords": [
-        35.77897313903639,
-        -96.71309940235186
+        35.68496474562422,
+        -96.78894135567967
       ],
       "time": "",
       "severity": "critical",
@@ -767,8 +767,8 @@
       "costFormatted": "$128.9M",
       "subcategory": "Installation, CA | Scope: 3-BAY HANGAR AT TRAVIS AIR FORCE BASE",
       "coords": [
-        35.792687866063154,
-        -119.31821857738399
+        36.29599288073856,
+        -119.69309390897581
       ],
       "time": "",
       "severity": "critical",
@@ -785,8 +785,8 @@
       "costFormatted": "$128.5M",
       "subcategory": "Installation, FL | Scope: OPTION PERIOD FOUR",
       "coords": [
-        27.786032293547247,
-        -82.05330289367451
+        27.973988496436295,
+        -81.35768484630655
       ],
       "time": "",
       "severity": "critical",
@@ -797,14 +797,14 @@
       "id": "W912HV23C0006",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: NISHIMATSU CONSTRUCTION CO.,LTD. ($127.9M)",
+      "title": "MILCON: NISHIMATSU CONSTRUCTION CO.,LTD. ($128.0M)",
       "projectName": "MILCON CONSTRUCT RESCUE HELICOPTER OPS MAINTENANCE HANGAR, KADENA A...",
-      "cost": 127905978.63,
-      "costFormatted": "$127.9M",
+      "cost": 127960824.01,
+      "costFormatted": "$128.0M",
       "subcategory": "Installation, US | Scope: MILCON CONSTRUCT RESCUE HELICOPTER OPS MAINTENANCE HANGAR, KADENA AIR BASE, OKINAWA, ",
       "coords": [
-        26.33597999883077,
-        127.77741533997904
+        26.353310922205964,
+        127.7650148347402
       ],
       "time": "",
       "severity": "critical",
@@ -821,8 +821,8 @@
       "costFormatted": "$125.8M",
       "subcategory": "Installation, NY | Scope: REPAIR BUILDING 740, LEE BARRACKS AND REPAIR BUILDING 738, SHERMAN BARRACKS, WEST POI",
       "coords": [
-        42.25719792238153,
-        -74.91373011409199
+        41.90129675333341,
+        -74.5620669068874
       ],
       "time": "",
       "severity": "critical",
@@ -839,8 +839,8 @@
       "costFormatted": "$124.3M",
       "subcategory": "Installation, NY | Scope: BRADLEY BARRACKS WEST POINT",
       "coords": [
-        42.26952698755725,
-        -75.00046883770902
+        42.10547297779072,
+        -74.66726266338206
       ],
       "time": "",
       "severity": "critical",
@@ -857,8 +857,8 @@
       "costFormatted": "$119.9M",
       "subcategory": "Installation, VA | Scope: BARRACKS COMPLEX, FORT LEE, VA",
       "coords": [
-        38.10949914235117,
-        -78.11070056441726
+        37.85196788245735,
+        -77.76767901255396
       ],
       "time": "",
       "severity": "critical",
@@ -875,8 +875,8 @@
       "costFormatted": "$117.2M",
       "subcategory": "Installation, CA | Scope: MCON P-391 F-35C HANGAR 6, PHASE 2",
       "coords": [
-        35.9582064424043,
-        -119.73528510254096
+        36.30539688765392,
+        -120.06792130916648
       ],
       "time": "",
       "severity": "critical",
@@ -893,8 +893,8 @@
       "costFormatted": "$116.8M",
       "subcategory": "Installation, MO | Scope: IGF::OT::IGF CLINIC AND TENANT BLDG, JEFFERSON BARRACKS, ST LOUIS MO.",
       "coords": [
-        38.739931201150654,
-        -91.92598777154339
+        38.16827922780452,
+        -92.38093703504065
       ],
       "time": "",
       "severity": "critical",
@@ -911,8 +911,8 @@
       "costFormatted": "$115.8M",
       "subcategory": "Installation, GU | Scope: FY25 MCON P-2301 HSC-25 COMPLEX AT THE ANDERSEN AIR FORCE BASE, GUAM, MARIANA ISLANDS",
       "coords": [
-        13.576923409733045,
-        144.91644739605985
+        13.586241707160955,
+        144.91691348829292
       ],
       "time": "",
       "severity": "critical",
@@ -929,8 +929,8 @@
       "costFormatted": "$113.4M",
       "subcategory": "Installation, OK | Scope: CONSTRUCTION OF AIT BARRACKS BUILDING AT FORT SILL, OK",
       "coords": [
-        35.71172669496574,
-        -97.17822315642118
+        35.85687920391641,
+        -96.65115144773749
       ],
       "time": "",
       "severity": "critical",
@@ -941,14 +941,14 @@
       "id": "W9128F22C0025",
       "type": "programs",
       "topCategory": "contingency",
-      "title": "MILCON: FEDERAL CONTRACTING INC ($111.9M)",
+      "title": "MILCON: FEDERAL CONTRACTING INC ($112.0M)",
       "projectName": "CONSTRUCT B-21 MPF/FTD FACILITIES",
-      "cost": 111933457.28,
-      "costFormatted": "$111.9M",
+      "cost": 111971990.28,
+      "costFormatted": "$112.0M",
       "subcategory": "Installation, SD | Scope: CONSTRUCT B-21 MPF/FTD FACILITIES",
       "coords": [
-        44.355888217381086,
-        -99.30076110204094
+        44.55554716748916,
+        -99.29025403206231
       ],
       "time": "",
       "severity": "critical",
@@ -965,8 +965,8 @@
       "costFormatted": "$111.5M",
       "subcategory": "Installation, MD | Scope: PHASE II CONSTRUCTION FOR P-691 AIRCRAFT DEVELOPMENT AND MAINTENANCE FACILITY, NAS PA",
       "coords": [
-        38.78254677842396,
-        -77.14150442001996
+        39.41367102972654,
+        -77.17168556877161
       ],
       "time": "",
       "severity": "critical",
@@ -983,8 +983,8 @@
       "costFormatted": "$108.6M",
       "subcategory": "Installation, OK | Scope: FY23 KC-46A 2-BAY PDM HANGAR AT TINKER AIR FORCE BASE, OKLAHOMA.",
       "coords": [
-        35.953680933296404,
-        -97.16967528606169
+        35.61285419553195,
+        -96.90159226327272
       ],
       "time": "",
       "severity": "critical",
